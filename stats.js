@@ -209,10 +209,10 @@ async function externalDisk(mountPoint) {
   }
 }
 
-/** The 465G external disk holding the weekly backups. */
+/** The external disk holding the backups. */
 const backupDisk = () => externalDisk(BACKUP_MOUNT);
 
-/** The 5T portable drive holding the media library. */
+/** The portable drive holding the media library. */
 const mediaDisk = () => externalDisk(MEDIA_MOUNT);
 
 function percentOf(idle, total) {

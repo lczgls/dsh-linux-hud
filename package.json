@@ -1,0 +1,29 @@
+{
+  "name": "dsh-linux-hud",
+  "version": "1.0.1",
+  "private": true,
+  "description": "Linux host status card in the DeepSeek Harness sidebar foot (CPU / memory / disks / temperature / load / network / top processes)",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "stats.js",
+    "client.js",
+    "README.md"
+  ],
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.0.5"
+  },
+  "license": "MIT"
+}
